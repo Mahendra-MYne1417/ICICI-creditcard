@@ -1,0 +1,13 @@
+classpath:C:\Users\mahen\.m2\repository\com\vaadin\vaadin-client\8.10.3\vaadin-client-8.10.3.jar	3124833:1585294166000
+classpath:C:\Users\mahen\.m2\repository\com\vaadin\vaadin-shared\8.10.3\vaadin-shared-8.10.3.jar	544650:1585294178000
+classpath:C:\Users\mahen\.m2\repository\com\vaadin\vaadin-server\8.10.3\vaadin-server-8.10.3.jar	2763976:1585294173000
+classpath:C:\Users\mahen\.m2\repository\org\jsoup\jsoup\1.11.2\jsoup-1.11.2.jar	392351:1511153020000
+classpath:C:\Users\mahen\.m2\repository\com\vaadin\external\gentyref\1.2.0.vaadin1\gentyref-1.2.0.vaadin1.jar	23506:1492609260000
+classpath:C:\Users\mahen\.m2\repository\com\google\gwt\gwt-elemental\2.8.2\gwt-elemental-2.8.2.jar	1773999:1508349417000
+classpath:C:\Users\mahen\.m2\repository\com\google\gwt\gwt-user\2.8.2\gwt-user-2.8.2.jar	16297776:1508349357000
+classpath:C:\Users\mahen\.m2\repository\com\google\jsinterop\jsinterop-annotations\1.0.2\jsinterop-annotations-1.0.2.jar	4075:1508349485000
+classpath:C:\Users\mahen\.m2\repository\com\google\jsinterop\jsinterop-annotations\1.0.2\jsinterop-annotations-1.0.2-sources.jar	9513:1508349490000
+classpath:C:\Users\mahen\.m2\repository\javax\validation\validation-api\1.0.0.GA\validation-api-1.0.0.GA.jar	47433:1267076591000
+classpath:C:\Users\mahen\.m2\repository\javax\validation\validation-api\1.0.0.GA\validation-api-1.0.0.GA-sources.jar	65220:1267076591000
+classpath:C:\Users\mahen\.m2\repository\javax\servlet\javax.servlet-api\3.0.1\javax.servlet-api-3.0.1.jar	85353:1310499652000
+classpath:C:\Users\mahen\.m2\repository\org\w3c\css\sac\1.3\sac-1.3.jar	15808:1206247370000
