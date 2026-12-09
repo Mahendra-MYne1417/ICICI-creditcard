@@ -56,6 +56,7 @@ When using the runtime compiler, running the application in the "run" mode
 significantly.
 
 The production module always automatically precompiles the theme for the production WAR.
+Testing automatic Jenkins build through GitHub webhook.
 
 Using Vaadin pre-releases
 -------------------------
