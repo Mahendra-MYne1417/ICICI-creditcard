@@ -57,7 +57,7 @@ significantly.
 
 The production module always automatically precompiles the theme for the production WAR.
 Testing automatic Jenkins build through GitHub webhook.
-
+Jenkins Declarative Pipeline with GitHub webhook integration.
 Using Vaadin pre-releases
 -------------------------
 
